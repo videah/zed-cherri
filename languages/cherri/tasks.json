@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Compile And Open",
+    "command": "cherri",
+    "args": ["$ZED_FILE", "--open"],
+    "tags": ["cherri-open"]
+  }
+]

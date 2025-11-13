@@ -1,0 +1,11 @@
+id = "cherri"
+name = "Cherri"
+description = "A Zed extension that adds basic support for the Apple Shortcut programming language Cherri."
+version = "0.1.0"
+schema_version = 1
+authors = ["videah <me@videah.net>"]
+repository = "https://github.com/videah/zed-cherri"
+
+[grammars.cherri]
+repository = "https://github.com/videah/tree-sitter-cherri"
+rev = "e010e236a9439ca883d5821f8d85a0c0a4c8e82e"

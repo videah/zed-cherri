@@ -8,4 +8,4 @@ repository = "https://github.com/videah/zed-cherri"
 
 [grammars.cherri]
 repository = "https://github.com/videah/tree-sitter-cherri"
-rev = "e010e236a9439ca883d5821f8d85a0c0a4c8e82e"
+rev = "c76ca6be39a1bb2b6e12091e3922be5a82b46229"
